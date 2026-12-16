@@ -55,10 +55,10 @@ var legend = `🌱 - Indicado para veganos
 
 var title = `*CARDÁPIO RU %s - %s - %s*`
 
-var modWarning = `Cardápio atualizado`
+var caloriesWarning = `Estimativa de calorias gerada por IA com base em uma porção individual. Pode conter imprecisões.`
 
-var taken = `Cardápio retirado de forma automatizada do site oficial do restaurante universitário disponível no link %s`
+var taken = `Cardápio obtido de forma automatizada pelo site oficial do restaurante universitário, disponível no link: %s.`
 
-var channel = `Essa mensagem foi enviada ao canal de WhatsApp disponível no link %s`
+var channel = `Esta mensagem foi enviada para o canal do WhatsApp, disponível no link: %s.`
 
-var copyright = "Esta mensagem e este canal não possuem relação com a universidade nem com o restaurante universitário"
+var copyright = `Esta mensagem e este canal não possuem relação com a universidade nem com o restaurante universitário.`
